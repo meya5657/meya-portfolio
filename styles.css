@@ -191,11 +191,11 @@ img {
   }
 
   .home-hero {
-    min-height: 70vh;
+    min-height: 50vh;
   }
 
   .home-hero-content {
-    min-height: 70vh;
+    min-height: 50vh;
     max-width: 42rem;
   }
 
@@ -220,18 +220,18 @@ img {
   }
 
   .home-hero {
-    min-height: calc(100vh - 6rem);
+    min-height: 0;
     border-radius: 0.75rem;
   }
 
   .home-hero-content {
-    min-height: calc(100vh - 6rem);
+    min-height: 0;
     justify-content: flex-end;
-    padding: 2rem 1.25rem 3.75rem;
+    padding: 4rem 1rem 1rem;
   }
 
   .home-hero-content .hero-name {
-    font-size: clamp(2.65rem, 15vw, 4.4rem);
+    font-size: clamp(2rem, 9.5vw, 3rem);
     line-height: 0.95;
   }
 
@@ -245,11 +245,7 @@ img {
     padding: 1.15rem;
   }
 
-  .home-hero-content .mt-8 {
-    width: 100%;
-  }
-
-  .home-hero-content .mt-8 a {
+  .home-hero-content .mt-6 a {
     flex: 1 1 100%;
     text-align: center;
   }
@@ -273,6 +269,46 @@ img {
 
   #resumeModalFrame {
     min-height: 0;
+  }
+}
+
+/* Hero photo has pale bands top and bottom; zoom past them. */
+.home-hero > img {
+  transform: scale(1.45);
+}
+
+/* Phone-friendly layout across pages */
+@media (max-width: 640px) {
+  main img.h-64,
+  main iframe.h-64 {
+    height: 11rem;
+  }
+
+  /* PDF previews don't render on most phones: hide them and show a plain button */
+  main iframe.h-64,
+  main iframe.h-\[34rem\] {
+    display: none;
+  }
+
+  main .resume-popup-trigger {
+    position: static;
+    width: 100%;
+    justify-content: flex-start;
+    background: none;
+    padding: 0;
+  }
+
+  main img.min-h-\[28rem\] {
+    min-height: 0;
+    max-height: 20rem;
+  }
+
+  main p {
+    overflow-wrap: break-word;
+  }
+
+  footer {
+    font-size: 0.8rem;
   }
 }
 

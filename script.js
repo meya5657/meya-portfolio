@@ -178,6 +178,10 @@ function closeResumeModal() {
 
 document.querySelectorAll(".resume-popup-trigger").forEach((trigger) => {
   trigger.addEventListener("click", () => {
+    if (window.matchMedia("(max-width: 640px)").matches) {
+      window.open(trigger.dataset.pdf, "_blank", "noopener");
+      return;
+    }
     if (!resumeModal || !resumeModalFrame || !resumeModalTitle) return;
     resumeModalTitle.textContent = trigger.dataset.title || "Resume Preview";
     resumeModalFrame.src = `${trigger.dataset.pdf}#toolbar=1&navpanes=0`;
