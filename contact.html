@@ -24,45 +24,65 @@
   <aside id="sidebar" class="sidebar glass fixed inset-y-0 left-0 z-50 flex flex-col justify-between p-6 lg:translate-x-0" aria-label="Primary navigation"><div><a href="index.html" class="block rounded-lg border border-white/60 bg-white/45 p-4"><span class="block text-sm font-semibold uppercase tracking-[0.18em] text-[#7f7f7f]">Portfolio</span><span class="mt-2 block text-2xl font-extrabold leading-tight text-[#262626]">Meya Johnson</span></a><nav class="mt-8 space-y-2"><a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959]" href="index.html"><i class="fa-solid fa-house w-5"></i> Home</a><a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959]" href="about.html"><i class="fa-solid fa-user w-5"></i> About Me</a><a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959]" href="projects.html"><i class="fa-solid fa-layer-group w-5"></i> Projects</a><a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959]" href="certifications.html"><i class="fa-solid fa-certificate w-5"></i> Certifications</a><a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959]" href="resume.html"><i class="fa-solid fa-file-lines w-5"></i> Resume</a><a class="nav-link active flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959]" href="contact.html" aria-current="page"><i class="fa-solid fa-envelope w-5"></i> Contact Me</a></nav></div></aside>
   <div id="sidebarOverlay" class="fixed inset-0 z-40 hidden bg-black/35 lg:hidden" aria-hidden="true"></div>
   <main id="main-content" class="main-shell min-h-screen px-4 pb-10 pt-20 sm:px-6 lg:px-10 lg:pt-10">
-    <section class="fade-section grid gap-6 xl:grid-cols-[0.85fr_1.15fr]">
-      <div class="glass rounded-lg p-7 sm:p-9"><p class="text-sm font-bold uppercase tracking-[0.2em] text-[#7f7f7f]">Contact Me</p><h1 class="mt-3 text-3xl font-extrabold sm:text-5xl">Let’s connect!</h1><p class="mt-5 leading-8 text-[#595959]">Meya typically responds within two business days with thoughtful next steps.</p><div class="mt-8 space-y-4"><a class="flex items-center gap-4 rounded border border-white/70 bg-white/45 p-4" href="mailto:meyaajohnson@gmail.com"><i class="fa-solid fa-envelope text-[#595959]"></i><span>maj5657@rit.edu</span></a><a class="flex items-center gap-4 rounded border border-white/70 bg-white/45 p-4" href="tel:+15550124077"><i class="fa-solid fa-phone text-[#595959]"></i><span>+1 (346)530-5852</span></a></div></div>
-      <form id="contactForm" class="glass rounded-lg p-7 sm:p-9" action="https://formspree.io/f/xkoevqrd" method="POST" novalidate><div class="grid gap-5 sm:grid-cols-2"><div><label class="font-semibold" for="name">Name</label><input class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="name" name="name" type="text" autocomplete="name" required minlength="2" /><p class="mt-1 hidden text-sm text-red-700" data-error-for="name">Please enter your name.</p></div><div><label class="font-semibold" for="email">Email</label><input class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="email" name="email" type="email" autocomplete="email" required /><p class="mt-1 hidden text-sm text-red-700" data-error-for="email">Please enter a valid email address.</p></div></div><div class="mt-5"><label class="font-semibold" for="subject">Subject</label><input class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="subject" name="subject" type="text" required minlength="4" /><p class="mt-1 hidden text-sm text-red-700" data-error-for="subject">Please add a short subject.</p></div><div class="mt-5"><label class="font-semibold" for="message">Message</label><textarea class="mt-2 min-h-36 w-full resize-y rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="message" name="message" required minlength="12"></textarea><p class="mt-1 hidden text-sm text-red-700" data-error-for="message">Please write at least 12 characters.</p></div><button class="mt-6 inline-flex items-center gap-2 rounded bg-[#595959] px-6 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#404040]" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button><p id="formStatus" class="mt-4 hidden rounded border border-[#a5a5a5]/70 bg-white/55 px-4 py-3 font-semibold text-[#595959]" role="status"></p></form>
-    </section>
-    <section id="booking" class="fade-section mt-6 glass rounded-lg p-7 sm:p-9" aria-labelledby="bookingTitle">
-      <p class="text-sm font-bold uppercase tracking-[0.2em] text-[#7f7f7f]">Book a Meeting</p>
-      <h2 id="bookingTitle" class="mt-3 text-2xl font-extrabold sm:text-4xl">Schedule time with me</h2>
-      <p class="mt-3 leading-7 text-[#595959]">Pick a date and time that works for you. I’ll get your request by email and reply to confirm.</p>
-      <div class="mt-8 grid gap-8 xl:grid-cols-[1fr_1fr]">
-        <div>
-          <div class="rounded-lg border border-white/70 bg-white/45 p-5">
-            <div class="flex items-center justify-between">
-              <button id="calPrev" class="inline-flex h-10 w-10 items-center justify-center rounded text-[#595959] transition hover:bg-white/80 disabled:cursor-not-allowed disabled:opacity-30" type="button" aria-label="Previous month"><i class="fa-solid fa-chevron-left"></i></button>
-              <h3 id="calMonth" class="text-lg font-extrabold" aria-live="polite"></h3>
-              <button id="calNext" class="inline-flex h-10 w-10 items-center justify-center rounded text-[#595959] transition hover:bg-white/80" type="button" aria-label="Next month"><i class="fa-solid fa-chevron-right"></i></button>
-            </div>
-            <div class="mt-4 grid grid-cols-7 gap-1 text-center text-xs font-bold uppercase tracking-wider text-[#7f7f7f]" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
-            <div id="calDays" class="mt-2 grid grid-cols-7 gap-1 text-center"></div>
-          </div>
-          <div class="mt-5">
-            <p id="slotsHint" class="font-semibold text-[#595959]"></p>
-            <div id="timeSlots" class="mt-3 grid grid-cols-3 gap-2 sm:grid-cols-5 xl:grid-cols-3 2xl:grid-cols-5"></div>
-          </div>
-        </div>
-        <form id="bookingForm" novalidate>
-          <p id="bookingSummary" class="rounded border border-white/70 bg-white/45 p-4 font-bold"></p>
-          <div class="mt-5 grid gap-5 sm:grid-cols-2">
-            <div><label class="font-semibold" for="bookName">Name</label><input class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="bookName" name="bookName" type="text" autocomplete="name" required minlength="2" /></div>
-            <div><label class="font-semibold" for="bookEmail">Email</label><input class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="bookEmail" name="bookEmail" type="email" autocomplete="email" required /></div>
-            <div><label class="font-semibold" for="bookPhone">Phone <span class="font-normal text-[#7f7f7f]">(optional)</span></label><input class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="bookPhone" name="bookPhone" type="tel" autocomplete="tel" /></div>
-            <div><label class="font-semibold" for="bookType">Meeting type</label><select class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959]" id="bookType" name="bookType"><option>Video call</option><option>Phone call</option><option>In person (Rochester, NY)</option></select></div>
-          </div>
-          <div class="mt-5"><label class="font-semibold" for="bookNote">What would you like to talk about? <span class="font-normal text-[#7f7f7f]">(optional)</span></label><textarea class="mt-2 w-full rounded border border-white/70 bg-white/65 px-4 py-3 text-[#262626] outline-none transition focus:border-[#595959] min-h-28 resize-y" id="bookNote" name="bookNote"></textarea></div>
-          <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <button id="bookingSubmit" class="mt-6 inline-flex items-center gap-2 rounded bg-[#595959] px-6 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#404040] disabled:opacity-60" type="submit"><i class="fa-solid fa-calendar-plus"></i> Request Meeting</button>
-          <p id="bookingStatus" class="mt-4 hidden rounded border border-[#a5a5a5]/70 bg-white/55 px-4 py-3 font-semibold text-[#595959]" role="status"></p>
-        </form>
+    <section class="fade-section glass rounded-lg p-6 sm:p-8">
+      <p class="text-sm font-bold uppercase tracking-[0.2em] text-[#7f7f7f]">Contact Me</p>
+      <h1 class="mt-2 text-3xl font-extrabold sm:text-4xl">Let’s connect!</h1>
+      <p class="mt-2 text-[#595959]">I usually reply within two business days.</p>
+      <div class="mt-5 flex flex-wrap gap-2">
+        <a class="inline-flex items-center gap-2 rounded border border-white/70 bg-white/55 px-4 py-2 text-sm font-semibold text-[#262626] transition hover:bg-white" href="mailto:meyaajohnson@gmail.com"><i class="fa-solid fa-envelope text-[#595959]" aria-hidden="true"></i>meyaajohnson@gmail.com</a>
+        <a class="inline-flex items-center gap-2 rounded border border-white/70 bg-white/55 px-4 py-2 text-sm font-semibold text-[#262626] transition hover:bg-white" href="tel:+13465305852"><i class="fa-solid fa-phone text-[#595959]" aria-hidden="true"></i>+1 (346) 530-5852</a>
+        <a class="inline-flex items-center gap-2 rounded border border-white/70 bg-white/55 px-4 py-2 text-sm font-semibold text-[#262626] transition hover:bg-white" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in text-[#595959]" aria-hidden="true"></i>LinkedIn</a>
       </div>
     </section>
+
+    <section class="fade-section mt-5 glass rounded-lg p-5 sm:p-8">
+      <div class="inline-flex rounded-lg border border-white/70 bg-white/45 p-1" role="tablist" aria-label="Contact options">
+        <button class="contact-tab rounded-md bg-[#370748] px-4 py-2 text-sm font-bold text-white transition" type="button" role="tab" aria-selected="true" data-tab="message">Send a message</button>
+        <button class="contact-tab rounded-md px-4 py-2 text-sm font-bold text-[#595959] transition" type="button" role="tab" aria-selected="false" data-tab="booking">Book a meeting</button>
+      </div>
+
+      <form id="contactForm" class="contact-panel mt-6 max-w-2xl" data-panel="message" action="https://formspree.io/f/xkoevqrd" method="POST" novalidate>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div><label class="text-sm font-semibold" for="name">Name</label><input class="mt-1 w-full rounded border border-white/70 bg-white/65 px-3 py-2.5 text-[#262626] outline-none transition focus:border-[#595959]" id="name" name="name" type="text" autocomplete="name" required minlength="2" /><p class="mt-1 hidden text-sm text-red-700" data-error-for="name">Please enter your name.</p></div>
+          <div><label class="text-sm font-semibold" for="email">Email</label><input class="mt-1 w-full rounded border border-white/70 bg-white/65 px-3 py-2.5 text-[#262626] outline-none transition focus:border-[#595959]" id="email" name="email" type="email" autocomplete="email" required /><p class="mt-1 hidden text-sm text-red-700" data-error-for="email">Please enter a valid email address.</p></div>
+        </div>
+        <div class="mt-4"><label class="text-sm font-semibold" for="message">Message</label><textarea class="mt-1 min-h-32 w-full resize-y rounded border border-white/70 bg-white/65 px-3 py-2.5 text-[#262626] outline-none transition focus:border-[#595959]" id="message" name="message" required minlength="12"></textarea><p class="mt-1 hidden text-sm text-red-700" data-error-for="message">Please write at least 12 characters.</p></div>
+        <button class="mt-5 inline-flex items-center gap-2 rounded bg-[#370748] px-6 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#4f0a67]" type="submit"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message</button>
+        <p id="formStatus" class="mt-4 hidden rounded border border-[#a5a5a5]/70 bg-white/55 px-4 py-3 font-semibold text-[#595959]" role="status"></p>
+      </form>
+
+      <div id="booking" class="contact-panel mt-6 hidden" data-panel="booking" aria-labelledby="bookingTitle">
+        <h2 id="bookingTitle" class="sr-only">Book a meeting</h2>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div>
+            <div class="rounded-lg border border-white/70 bg-white/45 p-4">
+              <div class="flex items-center justify-between">
+                <button id="calPrev" class="inline-flex h-9 w-9 items-center justify-center rounded text-[#595959] transition hover:bg-white/80 disabled:cursor-not-allowed disabled:opacity-30" type="button" aria-label="Previous month"><i class="fa-solid fa-chevron-left"></i></button>
+                <h3 id="calMonth" class="font-extrabold" aria-live="polite"></h3>
+                <button id="calNext" class="inline-flex h-9 w-9 items-center justify-center rounded text-[#595959] transition hover:bg-white/80" type="button" aria-label="Next month"><i class="fa-solid fa-chevron-right"></i></button>
+              </div>
+              <div class="mt-3 grid grid-cols-7 gap-1 text-center text-xs font-bold uppercase text-[#7f7f7f]" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+              <div id="calDays" class="mt-1 grid grid-cols-7 gap-1 text-center"></div>
+            </div>
+            <p id="slotsHint" class="mt-4 text-sm font-semibold text-[#595959]"></p>
+            <div id="timeSlots" class="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-4"></div>
+          </div>
+          <form id="bookingForm" novalidate>
+            <p id="bookingSummary" class="rounded border border-white/70 bg-white/45 p-3 text-sm font-bold"></p>
+            <div class="mt-4 grid gap-4 sm:grid-cols-2">
+              <div><label class="text-sm font-semibold" for="bookName">Name</label><input class="mt-1 w-full rounded border border-white/70 bg-white/65 px-3 py-2.5 text-[#262626] outline-none transition focus:border-[#595959]" id="bookName" name="bookName" type="text" autocomplete="name" required minlength="2" /></div>
+              <div><label class="text-sm font-semibold" for="bookEmail">Email</label><input class="mt-1 w-full rounded border border-white/70 bg-white/65 px-3 py-2.5 text-[#262626] outline-none transition focus:border-[#595959]" id="bookEmail" name="bookEmail" type="email" autocomplete="email" required /></div>
+            </div>
+            <div class="mt-4"><label class="text-sm font-semibold" for="bookType">Meeting type</label><select class="mt-1 w-full rounded border border-white/70 bg-white/65 px-3 py-2.5 text-[#262626] outline-none transition focus:border-[#595959]" id="bookType" name="bookType"><option>Video call</option><option>Phone call</option><option>In person (Rochester, NY)</option></select></div>
+            <div class="mt-4"><label class="text-sm font-semibold" for="bookNote">Topic <span class="font-normal text-[#7f7f7f]">(optional)</span></label><textarea class="mt-1 min-h-20 w-full resize-y rounded border border-white/70 bg-white/65 px-3 py-2.5 text-[#262626] outline-none transition focus:border-[#595959]" id="bookNote" name="bookNote"></textarea></div>
+            <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button id="bookingSubmit" class="mt-5 inline-flex items-center gap-2 rounded bg-[#370748] px-6 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#4f0a67] disabled:opacity-60" type="submit"><i class="fa-solid fa-calendar-plus" aria-hidden="true"></i> Request Meeting</button>
+            <p id="bookingStatus" class="mt-4 hidden rounded border border-[#a5a5a5]/70 bg-white/55 px-4 py-3 font-semibold text-[#595959]" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <footer class="fade-section mt-6 flex flex-col gap-3 rounded-lg border border-white/60 bg-[#262626]/90 px-6 py-4 text-sm text-[#dedede] shadow-xl sm:flex-row sm:items-center sm:justify-between">
       <div class="flex flex-wrap gap-x-4 gap-y-1">
         <a href="mailto:meyaajohnson@gmail.com" class="hover:text-white">meyaajohnson@gmail.com</a>
@@ -78,6 +98,21 @@
   </main>
   <button id="backToTop" class="fixed bottom-5 right-5 z-40 hidden h-12 w-12 items-center justify-center rounded bg-[#595959] text-white shadow-xl" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
   <script src="script.js?v=20261213-1"></script>
-  <script src="booking.js"></script>
+  <script src="booking.js?v=20261213-2"></script>
+  <script>
+    document.querySelectorAll(".contact-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".contact-tab").forEach((t) => {
+          const on = t === tab;
+          t.setAttribute("aria-selected", String(on));
+          t.classList.toggle("bg-[#370748]", on);
+          t.classList.toggle("text-white", on);
+          t.classList.toggle("text-[#595959]", !on);
+        });
+        document.querySelectorAll(".contact-panel").forEach((p) => p.classList.toggle("hidden", p.dataset.panel !== tab.dataset.tab));
+      });
+    });
+    if (location.hash === "#booking") document.querySelector('[data-tab="booking"]')?.click();
+  </script>
 </body>
 </html>

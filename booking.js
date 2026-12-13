@@ -145,7 +145,7 @@
       "Meeting type": form.elements.bookType.value,
       Name: name.value.trim(),
       Email: email.value.trim(),
-      Phone: form.elements.bookPhone.value.trim() || "Not provided",
+      Phone: form.elements.bookPhone?.value.trim() || "Not provided",
       Note: form.elements.bookNote.value.trim() || "No note",
       _honey: form.elements._honey.value,
     };
