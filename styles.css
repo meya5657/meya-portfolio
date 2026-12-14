@@ -408,3 +408,42 @@ input, textarea { cursor: text; }
 @media (max-width: 640px) { .resource-grid { grid-template-columns: minmax(0, 1fr); } .home-portrait { width: 80%; } .home-event { width: 100%; } }
 
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; max-width: 980px; margin: 56px auto 0; padding-top: 16px; border-top: 1px solid #111; font-size: 13px; color: #555; }
+
+/* ===== Sleek type everywhere (match the home page) ===== */
+body { -webkit-font-smoothing: antialiased; }
+main h1:not(.display) { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: clamp(36px, 5vw, 52px); line-height: 1.05; letter-spacing: 0; }
+main h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; letter-spacing: 0; }
+main h2.text-xl, main h2.font-bold { font-size: 26px; line-height: 1.15; }
+main .font-extrabold, main .font-bold, main strong { font-weight: 500; }
+main .uppercase { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; color: #555; }
+main .text-\[\#595959\] { color: #444; }
+main .rounded, main .rounded-lg, main .rounded-md { border-radius: 2px; }
+main .bg-\[\#595959\], main .bg-\[\#370748\] { background-color: var(--deep-plum); }
+main .hover\:bg-\[\#404040\]:hover, main .hover\:bg-\[\#4f0a67\]:hover { background-color: var(--plum); }
+main .text-\[\#370748\] { color: var(--plum); }
+
+/* ===== Projects: one slide per project ===== */
+.slider-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; max-width: 1100px; margin: 0 auto; padding-bottom: 16px; border-bottom: 1px solid #111; }
+.slider-controls { display: flex; align-items: center; gap: 8px; }
+.slider-count { font-size: 13px; color: #555; margin-right: 8px; font-variant-numeric: tabular-nums; }
+.slider-btn { width: 44px; height: 44px; border: 1px solid var(--deep-plum); color: var(--deep-plum); background: #fff; font-size: 18px; }
+.slider-btn:hover { background: var(--mist); }
+.slider { max-width: 1100px; margin: 0 auto; }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+.slides::-webkit-scrollbar { display: none; }
+.slides:focus-visible { outline-offset: 2px; }
+.slide { flex: 0 0 100%; scroll-snap-align: start; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 40px; align-items: center; padding: 32px 0; }
+.slide > button, .slide > iframe { width: 100%; background: var(--mist); }
+.slide img.h-64, .slide iframe.h-64 { height: 26rem; object-fit: contain; }
+.slide img.object-cover { object-fit: cover; }
+.slide .slide-body { padding: 0; }
+.slide .slide-body h2 { font-size: 34px; margin-top: 10px; }
+.slide .slide-body p { font-size: 15px; line-height: 1.7; }
+.slide-tabs { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 14px; border-top: 1px solid #d9d9d9; }
+.slide-tabs button { background: none; border: 0; padding: 8px 0; font-size: 12.5px; color: #555; text-align: left; }
+.slide-tabs button[aria-current="true"] { color: var(--plum); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 900px) {
+  .slide { grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; }
+  .slide img.h-64, .slide iframe.h-64 { height: 15rem; }
+  .slide .slide-body h2 { font-size: 28px; }
+}
