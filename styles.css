@@ -447,3 +447,12 @@ main .text-\[\#370748\] { color: var(--plum); }
   .slide img.h-64, .slide iframe.h-64 { height: 15rem; }
   .slide .slide-body h2 { font-size: 28px; }
 }
+
+/* Contact page: lighter chips and labels */
+main .font-semibold { font-weight: 400; }
+main label.font-semibold { font-weight: 500; font-size: 12px; letter-spacing: 0.04em; color: #555; }
+main a > .fa-solid, main a > .fa-brands { color: var(--plum); }
+main .text-\[\#262626\] { color: #111; }
+main .border-white\/70 { border-color: #d9d9d9; }
+main input, main textarea { background: #fff; }
+main input:focus, main textarea:focus { border-color: var(--plum); }
