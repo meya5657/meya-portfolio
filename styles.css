@@ -381,9 +381,9 @@ input, textarea { cursor: text; }
 .home-contact { display: flex; flex-direction: column; gap: 4px; color: #555; margin-top: 14px; font-size: 14px; }
 .home-contact a, .home-bio a, .resource a:not(.btn-line), .site-footer a { color: var(--plum); }
 .home-contact a:hover, .site-footer a:hover { text-decoration: underline; }
-.home-photos { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: center; }
-.home-portrait { position: relative; width: 250px; aspect-ratio: 1060 / 940; overflow: hidden; }
-.home-portrait img { position: absolute; max-width: none; width: 163.02%; left: -31.6%; top: -67.02%; }
+.home-photos { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: center; width: 100%; }
+.home-portrait { position: relative; flex: none; width: 260px; aspect-ratio: 4 / 5; overflow: hidden; margin: 0 auto; }
+.home-portrait img { position: absolute; max-width: none; width: 229.79%; left: -65.03%; top: -67.02%; }
 .home-event { width: 320px; aspect-ratio: 4 / 3; object-fit: cover; }
 .home-bio { text-align: left; display: flex; flex-direction: column; gap: 14px; line-height: 1.65; font-size: 15px; }
 .home-bio p { margin: 0; }
@@ -405,7 +405,7 @@ input, textarea { cursor: text; }
 .resource-grid { display: grid; grid-template-columns: minmax(0, 0.5fr) minmax(0, 1.5fr); gap: 24px; width: 100%; margin: 8px 0; }
 .stat strong { display: block; font-family: "Instrument Serif", Georgia, serif; font-size: 44px; font-weight: 400; color: var(--plum); line-height: 1; }
 .stat span { font-size: 13px; color: #555; }
-@media (max-width: 640px) { .resource-grid { grid-template-columns: minmax(0, 1fr); } .home-portrait { width: 80%; } .home-event { width: 100%; } }
+@media (max-width: 640px) { .resource-grid { grid-template-columns: minmax(0, 1fr); } .home-portrait { width: 220px; } .home-event { width: 100%; } }
 
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; max-width: 980px; margin: 56px auto 0; padding-top: 16px; border-top: 1px solid #111; font-size: 13px; color: #555; }
 
