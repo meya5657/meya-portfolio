@@ -6,7 +6,7 @@
   <meta name="description" content="Meya Johnson's professional portfolio featuring selected projects, resume highlights, and contact information." />
   <meta name="keywords" content="Meya Johnson, portfolio, designer, developer, projects, resume, contact" />
   <meta name="author" content="Meya Johnson" />
-  <meta name="theme-color" content="#595959" />
+  <meta name="theme-color" content="#2a0f35" />
   <meta property="og:title" content="Meya Johnson's Portfolio" />
   <meta property="og:description" content="Welcome to My Portfolio! Explore Meya Johnson's work, background, resume, and contact details." />
   <meta property="og:type" content="website" />
@@ -24,114 +24,60 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="styles.css?v=20261213-1" />
+  <link rel="icon" href="photos/favicon.svg" type="image/svg+xml" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261213-joey" />
 </head>
 <body>
   <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10001] focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:shadow" href="#main-content">Skip to content</a>
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
 
-  <header class="fixed inset-x-0 top-0 z-50 flex items-center justify-between border-b border-white/60 bg-[#f2f2f2]/85 px-4 py-3 backdrop-blur-xl lg:hidden">
-    <a href="index.html" class="font-extrabold tracking-tight text-[#262626]">Meya Johnson</a>
-    <button id="menuToggle" class="inline-flex h-11 w-11 items-center justify-center rounded border border-[#a5a5a5]/70 bg-white/60 text-[#595959] transition hover:bg-white" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
-      <i class="fa-solid fa-bars" aria-hidden="true"></i>
-    </button>
+  <header class="mobile-bar fixed inset-x-0 top-0 z-50 flex items-center justify-between px-4 py-3 lg:hidden">
+    <a href="index.html" class="flex items-center gap-2 font-semibold text-white"><svg class="mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><text x="2" y="22" font-family="Instrument Serif, serif" font-style="italic" font-size="22" fill="currentColor">m</text><line x1="17" y1="28" x2="23" y2="6" stroke="currentColor" stroke-width="1.2"/><text x="21" y="29" font-family="Instrument Serif, serif" font-style="italic" font-size="18" fill="currentColor">aj</text></svg> Meya Johnson</a>
+    <button id="menuToggle" class="inline-flex h-11 w-11 items-center justify-center rounded border border-white/40 text-white" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
   </header>
-
-  <aside id="sidebar" class="sidebar glass fixed inset-y-0 left-0 z-50 flex flex-col justify-between p-6 lg:translate-x-0" aria-label="Primary navigation">
+  <aside id="sidebar" class="sidebar plum fixed inset-y-0 left-0 z-50 flex flex-col justify-between overflow-y-auto" aria-label="Primary navigation">
     <div>
-      <a href="index.html" class="block rounded-lg border border-white/60 bg-white/45 p-4 transition hover:bg-white/70">
-        <span class="block text-sm font-semibold uppercase tracking-[0.18em] text-[#7f7f7f]">Portfolio</span>
-        <span class="mt-2 block text-2xl font-extrabold leading-tight text-[#262626]">Meya Johnson</span>
-      </a>
-      <nav class="mt-8 space-y-2">
-        <a class="nav-link active flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959] transition hover:bg-white/70" href="index.html" aria-current="page"><i class="fa-solid fa-house w-5" aria-hidden="true"></i> Home</a>
-        <a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959] transition hover:bg-white/70" href="about.html"><i class="fa-solid fa-user w-5" aria-hidden="true"></i> About Me</a>
-        <a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959] transition hover:bg-white/70" href="projects.html"><i class="fa-solid fa-layer-group w-5" aria-hidden="true"></i> Projects</a>
-        <a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959] transition hover:bg-white/70" href="resume.html"><i class="fa-solid fa-file-lines w-5" aria-hidden="true"></i> Resume</a>
-        <a class="nav-link flex items-center gap-3 rounded px-4 py-3 font-semibold text-[#595959] transition hover:bg-white/70" href="contact.html"><i class="fa-solid fa-envelope w-5" aria-hidden="true"></i> Contact Me</a>
-      </nav>
+      <a href="index.html" class="brand"><svg class="mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><text x="2" y="22" font-family="Instrument Serif, serif" font-style="italic" font-size="22" fill="currentColor">m</text><line x1="17" y1="28" x2="23" y2="6" stroke="currentColor" stroke-width="1.2"/><text x="21" y="29" font-family="Instrument Serif, serif" font-style="italic" font-size="18" fill="currentColor">aj</text></svg><span><span class="brand-name">Meya Johnson</span><span class="brand-mail">meyaajohnson@gmail.com</span></span></a>
+      <nav class="side-nav"><a class="side-link active" href="index.html" aria-current="page">Home</a><a class="side-link" href="resume.html">Resume</a><a class="side-link" href="projects.html">Research <span aria-hidden="true">&#9656;</span></a><div class="side-sub"><a href="projects.html#cellulase-structure">Cellulase structural analysis</a><a href="projects.html#cellulase-dashboard">Cellulase dashboard</a><a href="projects.html#senegal-gis">Senegal water &amp; pollution (GIS)</a><a href="projects.html#manila-gis">Manila disaster prediction (GIS)</a><a href="projects.html#manatee">Manatee cause of death</a><a href="projects.html#monitoring-pollution">Monitoring pollution &amp; pH</a><a href="projects.html#robotics">Hierarchical robotic networks</a></div><a class="side-link" href="projects.html#project-auria">Projects <span aria-hidden="true">&#9656;</span></a><div class="side-sub"><a href="projects.html#project-auria">Project Auria</a></div><a class="side-link" href="resources.html">Resources <span aria-hidden="true">&#9656;</span></a><div class="side-sub"><a href="resources.html#scholarship-database">Scholarship database</a></div><a class="side-link" href="about.html">About &amp; Leadership</a><a class="side-link" href="certifications.html">Certifications</a><a class="side-link" href="contact.html">Contact</a></nav>
     </div>
-    <div class="space-y-5">
-      <div class="flex items-center gap-3" aria-label="Social media links">
-        <a class="inline-flex h-10 w-10 items-center justify-center rounded border border-white/70 bg-white/45 text-[#595959] transition hover:-translate-y-0.5 hover:bg-white" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-        <a class="inline-flex h-10 w-10 items-center justify-center rounded border border-white/70 bg-white/45 text-[#595959] transition hover:-translate-y-0.5 hover:bg-white" href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-        
-      </div>
-      
+    <div class="side-social">
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+      <a href="https://github.com/meya5657" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
     </div>
   </aside>
   <div id="sidebarOverlay" class="fixed inset-0 z-40 hidden bg-black/35 lg:hidden" aria-hidden="true"></div>
 
-  <main id="main-content" class="main-shell min-h-screen px-4 pb-10 pt-20 sm:px-6 lg:px-10 lg:pt-10">
-    <section class="home-hero fade-section relative min-h-[50vh] overflow-hidden rounded-lg border border-white/60 shadow-2xl">
-      <img class="absolute inset-0 h-full w-full object-cover" src="photos/BKINDEe.jpg" alt="A polished workspace with silver-toned materials" />
-      <div class="home-hero-overlay absolute inset-0 bg-gradient-to-r from-[#262626]/78 via-[#595959]/40 to-transparent"></div>
-      <div class="home-hero-content relative z-10 flex min-h-[50vh] max-w-3xl flex-col justify-center px-6 py-10 text-white sm:px-10 lg:px-12">
-        <div class="hero-text-glass rounded-lg border border-white/35 bg-[#262626]/35 p-5 shadow-2xl backdrop-blur-md sm:p-6">
-          <h1 class="hero-name text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">Meya Johnson</h1>
-          <p class="mt-4 max-w-2xl text-base leading-7 text-[#f2f2f2] sm:text-lg">Hello, my name is Meya Johnson, and I am a passionate 3rd year astrophysics and biotechnology and molecular biosciences major at Rochester Institute of Technology.</p>
-          <div class="mt-6 flex flex-wrap gap-3">
-            <a href="projects.html" class="rounded bg-white px-5 py-2.5 font-bold text-[#595959] transition hover:-translate-y-0.5 hover:bg-[#f2f2f2]">View Projects</a>
-            <a href="contact.html" class="rounded border border-white/80 px-5 py-2.5 font-bold text-white transition hover:-translate-y-0.5 hover:bg-white/15">Start a Conversation</a>
-          </div>
-        </div>
+  <main id="main-content" class="main-shell min-h-screen px-5 pb-16 pt-24 sm:px-8 lg:pt-14">
+    <div class="home-col fade-section">
+      <h1 class="display">Meya Johnson</h1>
+      <div class="home-contact">
+        <span>Rochester, NY &middot; Houston, TX</span>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>Personal: <a href="mailto:meyaajohnson@gmail.com">meyaajohnson@gmail.com</a></span>
+        <span>School: <a href="mailto:maj5657@rit.edu">maj5657@rit.edu</a></span>
       </div>
-    </section>
-
-    <section class="fade-section pt-6" aria-labelledby="updates-heading">
-      <h2 id="updates-heading" class="mb-3 text-2xl font-extrabold">Latest Updates</h2>
-      <div class="grid gap-4 md:grid-cols-3">
-        <a href="projects.html" class="glass group flex flex-row overflow-hidden rounded-lg md:flex-col transition hover:-translate-y-0.5">
-          <img class="w-28 shrink-0 object-cover sm:w-40 md:h-32 md:w-full" src="photos/project-auria-group.png" alt="Project Auria team display at Imagine RIT" />
-          <div class="p-3 sm:p-4">
-            <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">2026 Research</p>
-            <h3 class="mt-1 font-extrabold text-[#262626]">Project Auria at Imagine RIT</h3>
-            <p class="mt-1 text-sm leading-6 text-[#595959]">A solar-powered backpack concept for practical, student-centered energy access.</p>
-          </div>
-        </a>
-        <a href="projects.html" class="glass group flex flex-row overflow-hidden rounded-lg md:flex-col transition hover:-translate-y-0.5">
-          <img class="w-28 shrink-0 object-cover sm:w-40 md:h-32 md:w-full" src="photos/disaster-prediction.png" alt="AI GIS disaster prediction story map title slide" />
-          <div class="p-3 sm:p-4">
-            <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">GIS Portfolio</p>
-            <h3 class="mt-1 font-extrabold text-[#262626]">AI GIS Disaster Prediction and Response</h3>
-            <p class="mt-1 text-sm leading-6 text-[#595959]">Geospatial storytelling on disaster risk and response in Manila, Philippines.</p>
-          </div>
-        </a>
-        <a href="about.html" class="glass group flex flex-row overflow-hidden rounded-lg md:flex-col transition hover:-translate-y-0.5">
-          <img class="w-28 shrink-0 object-cover sm:w-40 md:h-32 md:w-full" src="photos/social-preview.jpg" alt="Meya Johnson portfolio collage with academic and research logos" />
-          <div class="p-3 sm:p-4">
-            <p class="text-xs font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">Leadership Update</p>
-            <h3 class="mt-1 font-extrabold text-[#262626]">$5.16M+ Scholarship Resource Database</h3>
-            <p class="mt-1 text-sm leading-6 text-[#595959]">Thousands of scholarships and grants gathered to widen student access to funding.</p>
-          </div>
-        </a>
+      <div class="home-photos">
+        <div class="home-portrait"><img src="photos/about-photo1.png" alt="Portrait of Meya Johnson" /></div>
+        <img class="home-event" src="photos/project-auria-group.png" alt="Project Auria team display at Imagine RIT" />
       </div>
-    </section>
-
-    <section class="fade-section pt-6">
-      <div class="rounded-lg border border-white/60 bg-[#f2f2f2]/85 p-6 shadow-xl">
-        <h2 class="text-2xl font-extrabold">My Approach</h2>
-        <p class="mt-3 leading-7 text-[#595959]">To me, success is not only about personal achievement, but also about understanding how my growth, knowledge, and experiences can create opportunities for others. I interpret my drive for success as a responsibility to improve accessibility, share resources, and help people navigate challenges in ways that can positively impact their academic, professional, and personal lives.</p>
-        <blockquote class="mt-4 border-l-4 border-[#370748] pl-4 text-sm italic leading-6 text-[#595959]">"I want to discourage you from choosing anything or making any decision simply because it is safe. Things of value seldom are." ~ Toni Morrison</blockquote>
+      <div class="home-bio">
+        <p>I&rsquo;m an Astrophysics and Biotechnology student at the Rochester Institute of Technology with a foundation in computer science, programming and geospatial analysis. I build GIS models to study environmental challenges like marine pollution and disaster prediction, and I use Python, C++, ArcGIS and QGIS to support sustainable development and scientific research.</p>
+        <p>Through NSBE, ACA and undergraduate research, I&rsquo;ve focused on access: most visibly a database of $5.16M+ in scholarships and grants for students. I&rsquo;m looking for opportunities in biotechnology, space research and data-driven environmental analysis.</p>
       </div>
-    </section>
-
-    <footer class="fade-section mt-6 flex flex-col gap-3 rounded-lg border border-white/60 bg-[#262626]/90 px-6 py-4 text-sm text-[#dedede] shadow-xl sm:flex-row sm:items-center sm:justify-between">
-      <div class="flex flex-wrap gap-x-4 gap-y-1">
-        <a href="mailto:meyaajohnson@gmail.com" class="hover:text-white">meyaajohnson@gmail.com</a>
-        <a href="mailto:maj5657@rit.edu" class="hover:text-white">maj5657@rit.edu</a>
-        <span>Rochester, NY · Houston, TX</span>
+      <div class="home-actions">
+        <a class="btn-solid" href="resume.html">View resume</a>
+        <a class="btn-line" href="contact.html">Book a meeting</a>
       </div>
-      <div class="flex items-center gap-3">
-        <a class="inline-flex h-8 w-8 items-center justify-center rounded bg-white/10 transition hover:bg-white/20" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a class="inline-flex h-8 w-8 items-center justify-center rounded bg-white/10 transition hover:bg-white/20" href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <span>&copy; <span id="year"></span> Meya Johnson</span>
-      </div>
+      <blockquote class="home-quote">&ldquo;I want to discourage you from choosing anything or making any decision simply because it is safe. Things of value seldom are.&rdquo; <span>&mdash; Toni Morrison</span></blockquote>
+    </div>
+<footer class="site-footer">
+      <span>Rochester, NY &middot; Houston, TX</span>
+      <span><a href="mailto:meyaajohnson@gmail.com">meyaajohnson@gmail.com</a> &middot; <a href="mailto:maj5657@rit.edu">maj5657@rit.edu</a></span>
+      <span>&copy; <span id="year"></span> Meya Johnson</span>
     </footer>
   </main>
 
   <button id="backToTop" class="fixed bottom-5 right-5 z-40 hidden h-12 w-12 items-center justify-center rounded bg-[#595959] text-white shadow-xl transition hover:-translate-y-1 hover:bg-[#404040]" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
-  <script src="script.js?v=20261213-1"></script>
+  <script src="script.js?v=20261213-joey"></script>
 </body>
 </html>
