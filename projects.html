@@ -10,7 +10,7 @@
   <meta property="og:image:height" content="1080" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://meya5657.github.io/meya-portfolio/photos/social-preview.png" />
-  <title>Projects | Meya Johnson's Portfolio</title>
+  <title>Research | Meya Johnson's Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -36,115 +36,133 @@
     </div>
   </aside>
   <div id="sidebarOverlay" class="fixed inset-0 z-40 hidden bg-black/35 lg:hidden" aria-hidden="true"></div>
-  <main id="main-content" class="main-shell min-h-screen px-4 pb-10 pt-20 sm:px-6 lg:px-10 lg:pt-10">
-    <section class="fade-section slider-head">
-      <div>
+  <main id="main-content" class="main-shell min-h-screen px-4 pb-10 pt-20 sm:px-6 lg:px-10 lg:pt-14">
+    <section id="gridView" class="fade-section research-grid">
+      <header class="grid-head">
         <p class="eyebrow">Research &amp; Projects</p>
         <h1 class="display">Undergraduate &amp; program work</h1>
-      </div>
-      <div class="slider-controls">
-        <span class="slider-count" id="slideCount" aria-live="polite">01 / 08</span>
-        <button class="slider-btn" id="slidePrev" type="button" aria-label="Previous project">&larr;</button>
-        <button class="slider-btn" id="slideNext" type="button" aria-label="Next project">&rarr;</button>
+        <p>Astrophysics and biotechnology student at RIT. My research uses GIS, data and lab work to study enzymes for biofuels, water pollution and disaster risk.</p>
+      </header>
+      <div class="tiles">
+        <a class="tile" href="#cellulase-structure">
+          <div class="tile-img"><img src="photos/Screenshot%202026-11-20%20144720.png" alt="" loading="lazy" /></div>
+          <p>Protein Sequence &amp; Structural Analysis of Cellulases &ndash; Independent research (2026)</p>
+        </a>
+        <a class="tile" href="#cellulase-dashboard">
+          <div class="tile-img"><img src="photos/Screenshot%202026-11-20%20153702.png" alt="" loading="lazy" /></div>
+          <p>Cellulase Dashboard &ndash; Biotechnology research (2026)</p>
+        </a>
+        <a class="tile" href="#senegal-gis">
+          <div class="tile-img"><span class="tile-text">Senegal Seaports, Hydro Waste Waterways, Water Stress, Plastic Pollution in Relation to Population Density with Water Reservoirs</span></div>
+          <p>Senegal Water Stress &amp; Plastic Pollution &ndash; GISSIG Conference (2026)</p>
+        </a>
+        <a class="tile" href="#project-auria">
+          <div class="tile-img"><img src="photos/project-auria-group.png" alt="" loading="lazy" /></div>
+          <p>Project Auria &ndash; Imagine RIT (2026)</p>
+        </a>
+        <a class="tile" href="#manatee">
+          <div class="tile-img"><img src="photos/manatee-project.png" alt="" loading="lazy" /></div>
+          <p>Manatee Cause of Death &ndash; GIS project (2025)</p>
+        </a>
+        <a class="tile" href="#manila-gis">
+          <div class="tile-img"><img src="photos/disaster-prediction.png" alt="" loading="lazy" /></div>
+          <p>Disaster Prediction &amp; Response: Manila &ndash; SSL GIS (2025)</p>
+        </a>
+        <a class="tile" href="#monitoring-pollution">
+          <div class="tile-img"><img src="photos/monitoring-pollution.jpg" alt="" loading="lazy" /></div>
+          <p>Monitoring Pollution, Neutralizing pH &amp; Protecting the Sea &ndash; Naval Academy (2025)</p>
+        </a>
+        <a class="tile" href="#robotics">
+          <div class="tile-img"><img src="photos/hierarchical-robotics.jpg" alt="" loading="lazy" /></div>
+          <p>Hierarchical Robotic Networks &ndash; Robofest LTU (2024)</p>
+        </a>
       </div>
     </section>
 
-    <section class="fade-section slider" aria-roledescription="carousel" aria-label="Research and projects">
-      <div class="slides" id="slides" tabindex="0">
-      <article id="cellulase-dashboard" class="slide" aria-roledescription="slide">
-        <button class="gallery-trigger block w-full bg-[#1c1c1c]" type="button" data-full="photos/Screenshot%202026-11-20%20153702.png" aria-label="Open Cellulase Dashboard screenshot">
-          <img class="h-64 w-full object-cover object-[50%_34%] transition duration-300 hover:scale-105" src="photos/Screenshot%202026-11-20%20153702.png" alt="Cellulase Structural Analysis Dashboard showing amino-acid composition chart" />
+    <section id="detailView" class="detail" hidden>
+      <a class="back-link" href="#">&larr; All research</a>
+      <article id="cellulase-structure" class="proj" hidden>
+        <p class="eyebrow">Bioinformatics Research · Jun 2026-Present</p>
+        <h2 class="detail-title">Protein Sequence and Structural Analysis of Cellulases for Renewable Biofuel Production</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>Bioinformatics Research</dd></div><div><dt>When</dt><dd>Jun 2026-Present</dd></div></dl>
+        <button class="gallery-trigger detail-media" type="button" data-full="photos/Screenshot%202026-11-20%20144720.png" aria-label="Open larger image: Title slide: Protein Sequence and Structural Analysis of Cellulases">
+          <img src="photos/Screenshot%202026-11-20%20144720.png" alt="Title slide: Protein Sequence and Structural Analysis of Cellulases" />
         </button>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">Biotechnology Research · Jun 2026-Present</span>
-          <h2 class="mt-2 text-xl font-bold">Cellulase Dashboard</h2>
-          <p class="mt-3 leading-7 text-[#595959]">An independent biotechnology research project: an interactive Python dashboard for exploring cellulase protein sequences, covering sequence statistics, physicochemical properties, possible motifs and structural features, extremophile comparisons, and downloadable results.</p>
-          <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://cellulase-structural-dashboard.streamlit.app/" target="_blank" rel="noopener noreferrer">
-            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open Dashboard
-          </a>
-        </div>
-      </article>
-
-      <article id="cellulase-structure" class="slide" aria-roledescription="slide">
-        <button class="gallery-trigger block w-full bg-[#1c1c1c]" type="button" data-full="photos/Screenshot%202026-11-20%20144720.png" aria-label="Open Protein Sequence and Structural Analysis of Cellulases title slide">
-          <img class="h-64 w-full object-contain transition duration-300 hover:scale-105" src="photos/Screenshot%202026-11-20%20144720.png" alt="Title slide: Protein Sequence and Structural Analysis of Cellulases" />
-        </button>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">Bioinformatics Research · Jun 2026-Present</span>
-          <h2 class="mt-2 text-xl font-bold">Protein Sequence and Structural Analysis of Cellulases for Renewable Biofuel Production</h2>
-          <p class="mt-3 leading-7 text-[#595959]">Independent research comparing cellulase protein sequences and 3D structures across species to find conserved regions and structural differences that could guide enzyme engineering for biofuels.</p>
-          <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://www.figma.com/deck/7S7w5220QDKCc1tLNKNcQL/Proteins-Cellular-Project?node-id=2-42&amp;t=EajQMUZOZfMkVJmz-1" target="_blank" rel="noopener noreferrer">
+        <p class="detail-desc">Independent research comparing cellulase protein sequences and 3D structures across species to find conserved regions and structural differences that could guide enzyme engineering for biofuels.</p>
+        <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://www.figma.com/deck/7S7w5220QDKCc1tLNKNcQL/Proteins-Cellular-Project?node-id=2-42&amp;t=EajQMUZOZfMkVJmz-1" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-figma" aria-hidden="true"></i> View Presentation
           </a>
-        </div>
       </article>
-
-      <article id="senegal-gis" class="slide" aria-roledescription="slide">
-        <iframe class="h-64 w-full bg-white" src="photos/hydrowaste-gissig-2026.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Hydrowaste Waterways GIS conference PDF preview"></iframe>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">GISSIG Conference · 2026</span>
-          <h2 class="mt-2 text-xl font-bold">Senegal Seaports, Hydro Waste Waterways, Water Stress, Plastic Pollution in Relation to Population Density with Water Reservoirs</h2>
-          <p class="mt-3 leading-7 text-[#595959]">GIS conference research connecting water systems, stress, waste pathways, plastic pollution, population density, and reservoir conditions in Senegal.</p>
-          <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="photos/hydrowaste-gissig-2026.pdf" target="_blank" rel="noopener noreferrer">
+      <article id="cellulase-dashboard" class="proj" hidden>
+        <p class="eyebrow">Biotechnology Research · Jun 2026-Present</p>
+        <h2 class="detail-title">Cellulase Dashboard</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>Biotechnology Research</dd></div><div><dt>When</dt><dd>Jun 2026-Present</dd></div></dl>
+        <button class="gallery-trigger detail-media" type="button" data-full="photos/Screenshot%202026-11-20%20153702.png" aria-label="Open larger image: Cellulase Structural Analysis Dashboard showing amino-acid composition chart">
+          <img src="photos/Screenshot%202026-11-20%20153702.png" alt="Cellulase Structural Analysis Dashboard showing amino-acid composition chart" />
+        </button>
+        <p class="detail-desc">An independent biotechnology research project: an interactive Python dashboard for exploring cellulase protein sequences, covering sequence statistics, physicochemical properties, possible motifs and structural features, extremophile comparisons, and downloadable results.</p>
+        <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://cellulase-structural-dashboard.streamlit.app/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open Dashboard
+          </a>
+      </article>
+      <article id="senegal-gis" class="proj" hidden>
+        <p class="eyebrow">GISSIG Conference · 2026</p>
+        <h2 class="detail-title">Senegal Seaports, Hydro Waste Waterways, Water Stress, Plastic Pollution in Relation to Population Density with Water Reservoirs</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>GISSIG Conference</dd></div><div><dt>When</dt><dd>2026</dd></div></dl>
+        <iframe class="detail-media detail-pdf" src="photos/hydrowaste-gissig-2026.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Hydrowaste Waterways GIS conference PDF preview"></iframe>
+        <p class="detail-desc">GIS conference research connecting water systems, stress, waste pathways, plastic pollution, population density, and reservoir conditions in Senegal.</p>
+        <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="photos/hydrowaste-gissig-2026.pdf" target="_blank" rel="noopener noreferrer">
             <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> View PDF
           </a>
-        </div>
       </article>
-
-      <article id="project-auria" class="slide" aria-roledescription="slide">
-        <button class="gallery-trigger block w-full" type="button" data-full="photos/project-auria-group.png" aria-label="Open Project Auria photo">
-          <img class="h-64 w-full object-cover transition duration-300 hover:scale-105" src="photos/project-auria-group.png" alt="Project Auria display at Imagine RIT" />
+      <article id="project-auria" class="proj" hidden>
+        <p class="eyebrow">Imagine RIT · 2026</p>
+        <h2 class="detail-title">Project Auria</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>Imagine RIT</dd></div><div><dt>When</dt><dd>2026</dd></div></dl>
+        <button class="gallery-trigger detail-media" type="button" data-full="photos/project-auria-group.png" aria-label="Open larger image: Project Auria display at Imagine RIT">
+          <img src="photos/project-auria-group.png" alt="Project Auria display at Imagine RIT" />
         </button>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">Imagine RIT · 2026</span>
-          <h2 class="mt-2 text-xl font-bold">Project Auria</h2>
-          <p class="mt-3 leading-7 text-[#595959]">Solar powered backpack research and prototype work presented through Imagine RIT, combining portable charging, student needs, and applied engineering design.</p>
-          <div class="mt-5 flex flex-wrap gap-2">
+        <p class="detail-desc">Solar powered backpack research and prototype work presented through Imagine RIT, combining portable charging, student needs, and applied engineering design.</p>
+        <div class="mt-5 flex flex-wrap gap-2">
             <a class="inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="photos/project-auria-official-paper.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Official Paper</a>
             <a class="inline-flex items-center gap-2 rounded border border-[#595959]/40 bg-white/55 px-4 py-2 font-bold text-[#595959] transition hover:bg-white" href="photos/project-auria-research-paper.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Research Paper</a>
             <a class="inline-flex items-center gap-2 rounded border border-[#595959]/40 bg-white/55 px-4 py-2 font-bold text-[#595959] transition hover:bg-white" href="photos/project-auria-research-poster.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Research Poster</a>
             <button class="gallery-trigger inline-flex items-center gap-2 rounded border border-[#595959]/40 bg-white/55 px-4 py-2 font-bold text-[#595959] transition hover:bg-white" type="button" data-full="photos/project-auria-backpack.jpeg" aria-label="Open Project Auria backpack photo"><i class="fa-solid fa-image" aria-hidden="true"></i> Backpack Photo</button>
           </div>
-        </div>
       </article>
-
-      <article id="manatee" class="slide" aria-roledescription="slide">
-        <button class="gallery-trigger block w-full" type="button" data-full="photos/manatee-project.png" aria-label="Open Manatee Cause of Death project image">
-          <img class="h-64 w-full object-cover transition duration-300 hover:scale-105" src="photos/manatee-project.png" alt="Florida Fish and Wildlife Conservation Commission image for the Manatee project" />
+      <article id="manatee" class="proj" hidden>
+        <p class="eyebrow">GIS Project · 2025</p>
+        <h2 class="detail-title">Manatee Cause of Death Project</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>GIS Project</dd></div><div><dt>When</dt><dd>2025</dd></div></dl>
+        <button class="gallery-trigger detail-media" type="button" data-full="photos/manatee-project.png" aria-label="Open larger image: Florida Fish and Wildlife Conservation Commission image for the Manatee project">
+          <img src="photos/manatee-project.png" alt="Florida Fish and Wildlife Conservation Commission image for the Manatee project" />
         </button>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">GIS Project · 2025</span>
-          <h2 class="mt-2 text-xl font-bold">Manatee Cause of Death Project</h2>
-          <p class="mt-3 leading-7 text-[#595959]">GIS mapping project exploring manatee mortality patterns and environmental context through spatial data and interactive map analysis.</p>
-          <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://arcg.is/01q8fe0" target="_blank" rel="noopener noreferrer">
+        <p class="detail-desc">GIS mapping project exploring manatee mortality patterns and environmental context through spatial data and interactive map analysis.</p>
+        <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://arcg.is/01q8fe0" target="_blank" rel="noopener noreferrer">
             <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open Manatee Map
           </a>
-        </div>
       </article>
-
-      <article id="manila-gis" class="slide" aria-roledescription="slide">
-        <button class="gallery-trigger block w-full" type="button" data-full="photos/disaster-prediction.png" aria-label="Open SSL GIS disaster prediction project image">
-          <img class="h-64 w-full object-cover transition duration-300 hover:scale-105" src="photos/disaster-prediction.png" alt="SSL GIS disaster prediction and response story map cover" />
+      <article id="manila-gis" class="proj" hidden>
+        <p class="eyebrow">GIS Application · Feb 2025-Aug 2025</p>
+        <h2 class="detail-title">SSL GIS Disaster Prediction and Response: Manila, Philippines</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>GIS Application</dd></div><div><dt>When</dt><dd>Feb 2025-Aug 2025</dd></div></dl>
+        <button class="gallery-trigger detail-media" type="button" data-full="photos/disaster-prediction.png" aria-label="Open larger image: SSL GIS disaster prediction and response story map cover">
+          <img src="photos/disaster-prediction.png" alt="SSL GIS disaster prediction and response story map cover" />
         </button>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">GIS Application · Feb 2025-Aug 2025</span>
-          <h2 class="mt-2 text-xl font-bold">SSL GIS Disaster Prediction and Response: Manila, Philippines</h2>
-          <p class="mt-3 leading-7 text-[#595959]">A GIS and SSL-focused disaster prediction and response project examining spatial risk, response planning, and environmental vulnerability.</p>
-          <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://arcg.is/0arD8i0" target="_blank" rel="noopener noreferrer">
+        <p class="detail-desc">A GIS and SSL-focused disaster prediction and response project examining spatial risk, response planning, and environmental vulnerability.</p>
+        <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://arcg.is/0arD8i0" target="_blank" rel="noopener noreferrer">
             <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open ArcGIS
           </a>
-        </div>
       </article>
-
-      <article id="monitoring-pollution" class="slide" aria-roledescription="slide">
-        <button class="gallery-trigger block w-full" type="button" data-full="photos/monitoring-pollution.jpg" aria-label="Open marine robotics symposium poster">
-          <img class="h-64 w-full object-cover transition duration-300 hover:scale-105" src="photos/monitoring-pollution.jpg" alt="Monitoring pollution marine robotics symposium poster" />
+      <article id="monitoring-pollution" class="proj" hidden>
+        <p class="eyebrow">Navy Academy Marine Robotics Symposium · 2025</p>
+        <h2 class="detail-title">Monitoring Pollution, Neutralizing pH, and Protecting the Sea</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>Navy Academy Marine Robotics Symposium</dd></div><div><dt>When</dt><dd>2025</dd></div></dl>
+        <button class="gallery-trigger detail-media" type="button" data-full="photos/monitoring-pollution.jpg" aria-label="Open larger image: Monitoring pollution marine robotics symposium poster">
+          <img src="photos/monitoring-pollution.jpg" alt="Monitoring pollution marine robotics symposium poster" />
         </button>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">Navy Academy Marine Robotics Symposium · 2025</span>
-          <h2 class="mt-2 text-xl font-bold">Monitoring Pollution, Neutralizing pH, and Protecting the Sea</h2>
-          <p class="mt-3 leading-7 text-[#595959]">Marine robotics project focused on water quality monitoring, pH neutralization, and ocean protection through applied STEM research.</p>
-          <div class="mt-5 flex flex-wrap gap-2">
+        <p class="detail-desc">Marine robotics project focused on water quality monitoring, pH neutralization, and ocean protection through applied STEM research.</p>
+        <div class="mt-5 flex flex-wrap gap-2">
             <a class="inline-flex items-center gap-2 rounded border border-[#595959]/40 bg-white/55 px-4 py-2 font-bold text-[#595959] transition hover:bg-white" href="https://drive.google.com/file/d/1P9pYEyolzXw0feybQQQiCB0YJH_OJAie/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
               <i class="fa-brands fa-google-drive" aria-hidden="true"></i> Page 1
             </a>
@@ -152,24 +170,23 @@
               <i class="fa-brands fa-google-drive" aria-hidden="true"></i> Page 2
             </a>
           </div>
-        </div>
       </article>
-
-      <article id="robotics" class="slide" aria-roledescription="slide">
-        <button class="gallery-trigger block w-full" type="button" data-full="photos/hierarchical-robotics.jpg" aria-label="Open hierarchical robotics poster">
-          <img class="h-64 w-full object-cover transition duration-300 hover:scale-105" src="photos/hierarchical-robotics.jpg" alt="Hierarchical robotic networks poster" />
+      <article id="robotics" class="proj" hidden>
+        <p class="eyebrow">Robofest LTU · 2024</p>
+        <h2 class="detail-title">Hierarchical Robotic Networks: Decoding the Dynamics</h2>
+        <dl class="detail-meta"><div><dt>Context</dt><dd>Robofest LTU</dd></div><div><dt>When</dt><dd>2024</dd></div></dl>
+        <button class="gallery-trigger detail-media" type="button" data-full="photos/hierarchical-robotics.jpg" aria-label="Open larger image: Hierarchical robotic networks poster">
+          <img src="photos/hierarchical-robotics.jpg" alt="Hierarchical robotic networks poster" />
         </button>
-        <div class="slide-body">
-          <span class="text-sm font-bold uppercase tracking-[0.16em] text-[#7f7f7f]">Robofest LTU · 2024</span>
-          <h2 class="mt-2 text-xl font-bold">Hierarchical Robotic Networks: Decoding the Dynamics</h2>
-          <p class="mt-3 leading-7 text-[#595959]">Robotics research exploring MINDSTORMS NXT, MBOT, and V5 VEX autonomous systems through measurements, simulation, and comparative analysis.</p>
-          <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://drive.google.com/file/d/1LdJO7kThTUq19sPYaWrx3Y1maLP-RPdX/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+        <p class="detail-desc">Robotics research exploring MINDSTORMS NXT, MBOT, and V5 VEX autonomous systems through measurements, simulation, and comparative analysis.</p>
+        <a class="mt-5 inline-flex items-center gap-2 rounded bg-[#595959] px-4 py-2 font-bold text-white transition hover:bg-[#404040]" href="https://drive.google.com/file/d/1LdJO7kThTUq19sPYaWrx3Y1maLP-RPdX/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-google-drive" aria-hidden="true"></i> View Robotics File
           </a>
-        </div>
       </article>
-      </div>
-      <nav class="slide-tabs" id="slideTabs" aria-label="Jump to a project"></nav>
+      <nav class="detail-nav" aria-label="More projects">
+        <a id="prevProj" href="#"><span>&larr; Previous</span><strong></strong></a>
+        <a id="nextProj" href="#"><span>Next &rarr;</span><strong></strong></a>
+      </nav>
     </section>
     <footer class="site-footer">
       <span>Rochester, NY &middot; Houston, TX</span>
@@ -182,48 +199,36 @@
   <script src="script.js?v=20261213-joey"></script>
   <script>
     (() => {
-      const track = document.getElementById("slides");
-      const slides = [...track.querySelectorAll(".slide")];
-      const count = document.getElementById("slideCount");
-      const tabs = document.getElementById("slideTabs");
-      const pad = (n) => String(n).padStart(2, "0");
-      slides.forEach((s, i) => {
-        const b = document.createElement("button");
-        b.type = "button";
-        const short = document.querySelector('.side-sub a[href$="#' + s.id + '"]');
-        b.textContent = pad(i + 1) + " " + (short ? short.textContent : s.querySelector("h2").textContent);
-        b.addEventListener("click", () => go(i));
-        tabs.appendChild(b);
-      });
-      let current = 0;
-      function mark(i) {
-        current = i;
-        count.textContent = pad(i + 1) + " / " + pad(slides.length);
-        [...tabs.children].forEach((b, j) => b.setAttribute("aria-current", j === i ? "true" : "false"));
+      const order = ["cellulase-structure", "cellulase-dashboard", "senegal-gis", "project-auria", "manatee", "manila-gis", "monitoring-pollution", "robotics"];
+      const grid = document.getElementById("gridView");
+      const detail = document.getElementById("detailView");
+      const prev = document.getElementById("prevProj");
+      const next = document.getElementById("nextProj");
+      const titleOf = (id) => document.getElementById(id).querySelector(".detail-title").textContent;
+      function show() {
+        const id = location.hash.slice(1);
+        const i = order.indexOf(id);
+        const open = i >= 0;
+        grid.hidden = open;
+        detail.hidden = !open;
+        grid.classList.add("visible");
+        document.querySelectorAll(".proj").forEach((a) => { a.hidden = a.id !== id; });
+        document.querySelectorAll(".side-sub a").forEach((a) => {
+          a.classList.toggle("current", open && a.getAttribute("href") === "projects.html#" + id);
+        });
+        if (open) {
+          const p = order[(i - 1 + order.length) % order.length];
+          const n = order[(i + 1) % order.length];
+          prev.href = "#" + p; prev.querySelector("strong").textContent = titleOf(p);
+          next.href = "#" + n; next.querySelector("strong").textContent = titleOf(n);
+          document.title = titleOf(id) + " | Meya Johnson's Portfolio";
+        } else {
+          document.title = "Research | Meya Johnson's Portfolio";
+        }
+        window.scrollTo(0, 0);
       }
-      function go(i, smooth = true) {
-        i = (i + slides.length) % slides.length;
-        track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: smooth ? "smooth" : "auto" });
-        mark(i);
-      }
-      document.getElementById("slidePrev").addEventListener("click", () => go(current - 1));
-      document.getElementById("slideNext").addEventListener("click", () => go(current + 1));
-      track.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowRight") { e.preventDefault(); go(current + 1); }
-        if (e.key === "ArrowLeft") { e.preventDefault(); go(current - 1); }
-      });
-      let t;
-      track.addEventListener("scroll", () => {
-        clearTimeout(t);
-        t = setTimeout(() => mark(Math.round(track.scrollLeft / track.clientWidth)), 80);
-      });
-      function fromHash(smooth) {
-        const i = slides.findIndex((s) => "#" + s.id === location.hash);
-        if (i >= 0) { go(i, smooth); track.scrollIntoView({ block: "start" }); }
-      }
-      window.addEventListener("hashchange", () => fromHash(true));
-      fromHash(false);
-      mark(current);
+      window.addEventListener("hashchange", show);
+      show();
     })();
   </script>
 </body>
